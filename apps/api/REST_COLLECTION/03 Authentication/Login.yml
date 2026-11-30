@@ -14,7 +14,11 @@ http:
       value: application/json
   body:
     type: json
-    data: ""
+    data: |-
+      {
+        "email": "sample-remodeling@mail.com",
+        "password": 
+      }
 
 runtime:
   scripts:
