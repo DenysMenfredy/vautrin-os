@@ -22,13 +22,13 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "twilio": "^5.4.0"
+    "twilio": "^6.3.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.2",
     "@vautrin/testing": "workspace:*",
-    "typescript": "^5.7.2",
+    "typescript": "^7.0.2",
     "vite": "^8.3.3",
-    "vitest": "4.1.11"
+    "vitest": "5.1.2"
   }
 }
