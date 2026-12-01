@@ -22,13 +22,13 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "ioredis": "^6.0.0"
+    "ioredis": "^6.1.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.2",
+    "@types/node": "^26.6.11",
     "@vautrin/testing": "workspace:*",
     "typescript": "^5.7.2",
-    "vite": "^8.3.3",
+    "vite": "^8.4.0",
     "vitest": "4.1.11"
   }
 }
