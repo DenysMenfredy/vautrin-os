@@ -1,0 +1,21 @@
+# Code owners
+#
+# Review ownership for the paths where a mistake is expensive. CODEOWNERS only
+# enforces review when the branch ruleset requires code-owner review; keep the
+# map accurate either way so reviewers are routed correctly.
+#
+# Agents do not have GitHub identities. The CTO records its review on the PR
+# and the human repository owner account is the current reviewer of record.
+
+# Release, security configuration and infrastructure
+/.github/ @DenysMenfredy
+/infra/ @DenysMenfredy
+
+# Authentication, authorization and platform control plane
+/packages/auth/ @DenysMenfredy
+/apps/api/src/auth/ @DenysMenfredy
+/apps/api/src/authz/ @DenysMenfredy
+/apps/api/src/admin/ @DenysMenfredy
+
+# Tenant isolation is defined by the schema and its migrations
+/packages/database/prisma/ @DenysMenfredy
