@@ -15,26 +15,26 @@
     "test:integration": "dotenv -e ../../.env -- vitest run --config vitest.integration.config.ts"
   },
   "dependencies": {
-    "@nestjs/bullmq": "^12.0.0",
-    "@nestjs/common": "^12.0.3",
-    "@nestjs/core": "^12.0.3",
+    "@nestjs/bullmq": "^12.0.2",
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/core": "^12.6.3",
     "@vautrin/config": "workspace:*",
     "@vautrin/contracts": "workspace:*",
     "@vautrin/database": "workspace:*",
     "@vautrin/queues": "workspace:*",
-    "bullmq": "^6.3.8",
-    "ioredis": "^6.0.0",
+    "bullmq": "^6.7.10",
+    "ioredis": "^6.1.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1"
   },
   "devDependencies": {
-    "@nestjs/cli": "^12.0.0",
-    "@nestjs/testing": "^12.0.3",
-    "@types/node": "^26.6.2",
+    "@nestjs/cli": "^12.0.15",
+    "@nestjs/testing": "^12.6.3",
+    "@types/node": "^26.6.11",
     "@vautrin/testing": "workspace:*",
     "dotenv-cli": "^8.0.0",
     "typescript": "^5.7.2",
-    "vite": "^8.3.3",
+    "vite": "^8.4.0",
     "vitest": "4.1.11"
   },
   "files": [

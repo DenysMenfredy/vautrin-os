@@ -33,14 +33,14 @@
     "db:studio": "pnpm --filter @vautrin/database studio"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.14",
-    "@types/node": "^26.6.2",
-    "@typescript-eslint/parser": "^8.70.0",
-    "eslint": "^10.11.0",
-    "eslint-plugin-vue": "^10.11.0",
-    "turbo": "^2.3.3",
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "^26.6.11",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.12.1",
+    "turbo": "^2.11.13",
     "typescript": "^5.7.2",
-    "vue-eslint-parser": "^10.4.1"
+    "vue-eslint-parser": "^10.4.2"
   },
   "pnpm": {
     "overrides": {
