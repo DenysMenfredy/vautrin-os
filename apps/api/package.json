@@ -36,11 +36,11 @@
     "@types/express": "^5.0.0",
     "@types/node": "^26.6.2",
     "@vautrin/testing": "workspace:*",
-    "dotenv-cli": "^8.0.0",
-    "twilio": "^5.4.0",
-    "typescript": "^5.7.2",
+    "dotenv-cli": "^11.1.0",
+    "twilio": "^6.3.1",
+    "typescript": "^7.0.2",
     "vite": "^8.3.3",
-    "vitest": "4.1.11"
+    "vitest": "5.1.2"
   },
   "type": "module",
   "files": [
